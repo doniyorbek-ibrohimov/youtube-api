@@ -10,8 +10,8 @@
 - [x] Securing Docker containers by removing root privileges
 
 ## 3. Query Optimization
-- [ ] Fix N+1 queries
-- [ ] Add cursor pagination
+- [x] Fix N+1 queries
+- [x] Add cursor pagination
 
 
   
